@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Llamp
+GenericName=Music Player
+Comment=A small Winamp-style music player
+Exec=llamp
+Icon=llamp
+Terminal=false
+Categories=AudioVideo;Audio;Player;Music;
+Keywords=winamp;music;mp3;radio;
+StartupWMClass=llamp
