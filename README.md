@@ -237,15 +237,6 @@ shapes (`region.txt`) are drawn as full rectangles. Dragging files onto the wind
 on X11 but not on Wayland, because the window library (winit 0.30) doesn't
 support it there.
 
-## Plan
-
-1. ~~Main window that plays music~~
-2. ~~Playlist and equalizer~~
-3. ~~Visualizers: classic bars and oscilloscope, spectrum, spectrogram, waves
-   and level meters~~
-4. ~~Library window: folder and artist tree, track details, album art~~
-5. ~~Internet radio, media keys, remembering the last session, installer~~
-6. ~~Play counts, ratings, smart playlists, iTunes import, radio recording~~
 
 The windows snap together as panels inside one real window. Sway ignores
 programs that try to place their own windows, even through X11, so separate
